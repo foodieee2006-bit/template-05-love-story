@@ -1,0 +1,626 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09051e">
+  <title>Galaxy of Love 💜</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<!-- 3D BOOK OPENING INTRO -->
+<div class="book-intro" id="bookIntro">
+
+    <div class="book-scene">
+
+        <div class="book" id="loveBook">
+
+            <div class="book-cover">
+                <div class="cover-content">
+                    <span class="cover-heart">💜</span>
+                    <h1>Our Love Story</h1>
+                    <p>A story written by two hearts</p>
+                    <span class="cover-infinity">∞</span>
+                </div>
+            </div>
+
+            <div class="book-pages">
+                <h2>Every Love Has A Story...</h2>
+                <p>And this one is ours. ❤️</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p class="book-opening-text">
+        A beautiful story is waiting for you...
+    </p>
+
+</div>
+
+
+  <canvas id="stars"></canvas>
+
+  <!-- INTRO SCREEN -->
+  <section id="intro" class="screen">
+    <div class="intro-content">
+      <p class="small-heading">A UNIVERSE MADE FOR YOU</p>
+
+      <div class="heart-scene">
+    <img src="images/intro.jpg"
+         alt="My Photo"
+         class="intro-photo">
+
+    <div class="heart-glow"></div>
+      </div>
+
+      <h1>Galaxy of <span>Love</span></h1>
+      <p class="subtitle">Some hearts shine brighter than stars...</p>
+
+      <button id="enterBtn" class="glow-btn">
+        ENTER MY WORLD ✨
+      </button>
+    </div>
+  </section>
+  <!-- AUTOMATIC LOVE SONG -->
+
+<div id="musicPlayer" style="
+position:fixed;
+bottom:20px;
+right:15px;
+z-index:30000;
+">
+    <audio id="loveSong" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" style="
+    padding:14px 20px;
+    border-radius:30px;
+    border:2px solid #d9a4ff;
+    background:#6825a5;
+    color:white;
+    font-size:15px;
+    ">
+        🎵 PLAY OUR SONG
+    </button>
+</div>
+
+
+
+
+  <!-- MAIN WEBSITE -->
+  <main id="main" class="hidden">
+
+    <header class="hero">
+      <p class="small-heading">WELCOME TO MY UNIVERSE</p>
+      <h1>Our Little <span>Galaxy</span> 💜</h1>
+      <p>Every star reminds me of a beautiful memory.</p>
+      <div class="scroll-hint">SCROLL TO EXPLORE ↓</div>
+    </header>
+
+    <!-- GALLERY -->
+    <section class="gallery-section">
+      <p class="small-heading">MEMORIES IN SPACE</p>
+      <h2>Our 3D Memories</h2>
+
+      <div class="carousel">
+        <button class="nav-btn" id="prev">❮</button>
+
+        <div class="carousel-stage" id="carousel">
+          <article class="photo-card active">
+            <img src="images/photo17.jpg" alt="Memory one">
+            <div class="photo-caption">Our First Memory 💜</div>
+          </article>
+
+          <article class="photo-card">
+            <img src="images/photo2.jpg" alt="Memory two">
+            <div class="photo-caption">Beautiful Moments ✨</div>
+          </article>
+
+          <article class="photo-card">
+            <img src="images/photo3.jpg" alt="Memory three">
+            <div class="photo-caption">Forever Together 🌙</div>
+          </article>
+
+          <article class="photo-card">
+            <img src="images/photo4.jpg" alt="Memory four">
+            <div class="photo-caption">My Favourite Person ❤️</div>
+          </article>
+
+          <article class="photo-card">
+            <img src="images/photo5.jpg" alt="Memory five">
+            <div class="photo-caption">Endless Love 💫</div>
+          </article>
+          
+<article class="photo-card">
+  <img src="images/photo6.jpg" alt="Memory six">
+  <div class="photo-caption">Sweetest Smile 💕</div>
+</article>
+
+<article class="photo-card">
+  <img src="images/photo7.jpg" alt="Memory seven">
+  <div class="photo-caption">Our Happy Place 🌌</div>
+</article>
+
+<article class="photo-card">
+  <img src="images/photo8.jpg" alt="Memory eight">
+  <div class="photo-caption">Special Moments 💫</div>
+</article>
+
+<article class="photo-card">
+  <img src="images/photo9.jpg" alt="Memory nine">
+  <div class="photo-caption">My Favourite Story 💜</div>
+</article>
+
+<article class="photo-card">
+  <img src="images/photo10.jpg" alt="Memory ten">
+  <div class="photo-caption">Forever Memories ❤️</div>
+</article>
+
+        </div>
+
+        <button class="nav-btn" id="next">❯</button>
+      </div>
+
+      <p class="swipe-text">Tap the arrows to explore memories</p>
+    </section>
+    
+<!-- ROMANTIC PHOTO ALBUM -->
+
+<section class="album-section" id="album">
+
+    <p class="small-heading">OUR BEAUTIFUL MEMORIES</p>
+
+    <h2>Our Love <span>Album ❤️</span></h2>
+
+    <p class="album-subtitle">
+        Every picture has a beautiful story...
+    </p>
+
+    <div class="album-grid">
+
+        <div class="album-item">
+            <img src="images/photo1.jpg" alt="Memory 1">
+            <span>Our Memory ❤️</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo2.jpg" alt="Memory 2">
+            <span>Beautiful Moments</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo3.jpg" alt="Memory 3">
+            <span>Forever Together</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo4.jpg" alt="Memory 4">
+            <span>Sweet Memories</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo5.jpg" alt="Memory 5">
+            <span>My Happiness</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo6.jpg" alt="Memory 6">
+            <span>Special Moments</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo16.jpg" alt="Memory 7">
+            <span>Little Memories</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo8.jpg" alt="Memory 8">
+            <span>Always Us</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo9.jpg" alt="Memory 9">
+            <span>My Favourite</span>
+        </div>
+
+        <div class="album-item">
+            <img src="images/photo10.jpg" alt="Memory 10">
+            <span>Endless Love</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo11.jpg" alt="Memory 10">
+            <span> Beyond Infinity</span>
+      </div>
+      
+      <div class="album-item">
+            <img src="images/photo12.jpg" alt="Memory 10">
+            <span>Forever & Ever</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo13.jpg" alt="Memory 10">
+            <span>Infinite Us</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo14.jpg" alt="Memory 10">
+            <span> Across Universes</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo15.jpg" alt="Memory 10">
+            <span>Until Eternity</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo7.jpg" alt="Memory 10">
+            <span>No Beginning, No End</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo17.jpg" alt="Memory 10">
+            <span> In Every Lifetime</span>
+        </div>
+      <div class="album-item">
+            <img src="images/photo18.jpg" alt="Memory 10">
+            <span>One Soul, Two Hearts</span>
+        </div>
+
+    </div>
+
+    <p class="album-footer">
+        ❤️ A thousand memories, one beautiful story ❤️
+    </p>
+
+</section>
+
+<!-- FULL SCREEN PHOTO VIEW -->
+
+<div class="album-viewer" id="albumViewer">
+    <button class="album-close" id="albumClose">×</button>
+    <button class="album-prev" id="albumPrev">❮</button>
+
+    <img id="albumFullImage" src="" alt="Memory">
+
+    <button class="album-next" id="albumNext">❯</button>
+    <p id="albumCaption"></p>
+</div>
+    
+<!-- INFINITE LOVE GALAXY -->
+
+<section class="love-galaxy">
+
+    <p class="small-heading">OUR LOVE HAS NO END</p>
+
+    <h2>Our Infinite <span>Universe</span></h2>
+
+    <div class="universe">
+
+        <div class="infinity-symbol">∞</div>
+
+        <div class="orbit-photo" data-index="0">
+            <img src="images/photo2.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="1">
+            <img src="images/photo4.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="2">
+            <img src="images/photo5.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="3">
+            <img src="images/photo6.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="4">
+            <img src="images/photo9.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="5">
+            <img src="images/photo11.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="6">
+            <img src="images/photo17.jpg" alt="Our memory">
+        </div>
+
+        <div class="orbit-photo" data-index="7">
+            <img src="images/photo18.jpg" alt="Our memory">
+        </div>
+
+    </div>
+
+    <h3>Two Hearts • One Universe</h3>
+
+    <p class="galaxy-message">
+        No matter how big the universe is,
+        my love for you is infinite. ❤️
+    </p>
+
+    <div class="galaxy-hearts">💜 ✨ 💖 ✨ 💙</div>
+
+</section>
+
+
+    
+<!-- LOVE LETTER ENVELOPE -->
+<section class="envelope-section">
+
+  <p class="small-heading">A SECRET MESSAGE FOR YOU</p>
+  <h2>Someone Has A Letter For You 💌</h2>
+
+  <div class="envelope-area">
+
+    <div class="envelope" id="envelope">
+
+      <div class="letter">
+        <h3>My Dearest ❤️</h3>
+        <p>
+          You are the beautiful part of my universe.
+          Every little moment with you is precious.
+          No matter how many stars shine above us,
+          you will always be my favourite one.
+        </p>
+        <h3>Forever Yours 💜</h3>
+      </div>
+
+      <div class="envelope-flap"></div>
+      <div class="envelope-front">💜</div>
+
+    </div>
+
+  </div>
+
+  <button class="glow-btn" id="openEnvelope">
+    OPEN MY LETTER 💌
+  </button>
+
+  <p class="letter-hint" id="letterHint">
+    Tap to discover a secret message
+  </p>
+
+</section>
+
+
+<!-- VIDEO MEMORIES -->
+<section class="video-section">
+
+  <p class="small-heading">OUR BEAUTIFUL JOURNEY</p>
+  <h2>Memories In Motion 🎬</h2>
+
+  <div class="video-gallery">
+
+    <div class="video-card">
+      <video controls playsinline preload="metadata">
+        <source src="videos/memory1 (1).mp4" type="video/mp4">
+      </video>
+      <h3>Beautiful Memory 01 💜</h3>
+    </div>
+
+    <div class="video-card">
+      <video controls playsinline preload="metadata">
+        <source src="videos/memory2 (1).mp4" type="video/mp4">
+      </video>
+      <h3>Beautiful Memory 02 ✨</h3>
+    </div>
+
+    <div class="video-card">
+      <video controls playsinline preload="metadata">
+        <source src="videos/memory3 (1).mp4" type="video/mp4">
+      </video>
+      <h3>Beautiful Memory 03 ❤️</h3>
+    </div>
+    <div class="video-card">
+      <video controls playsinline preload="metadata">
+        <source src="videos/memory4 (1).mp4" type="video/mp4">
+      </video>
+      <h3>Beautiful Memory 04 ✨</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CAKE CUTTING SURPRISE -->
+<section class="cake-section">
+
+  <p class="small-heading">A SWEET LITTLE CELEBRATION</p>
+  <h2>Make A Wish 🎂</h2>
+
+  <div class="cake-area">
+
+    <div class="cake-candles">
+      <div class="candle">
+        <div class="flame"></div>
+      </div>
+      <div class="candle">
+        <div class="flame"></div>
+      </div>
+      <div class="candle">
+        <div class="flame"></div>
+      </div>
+    </div>
+
+    <div class="cake" id="cake">
+      <div class="cake-top">
+        <span>💜</span>
+      </div>
+      <div class="cake-body"></div>
+      <div class="cake-bottom"></div>
+    </div>
+
+  </div>
+
+  <button class="glow-btn" id="cutCake">
+    🎂 CUT THE CAKE
+  </button>
+
+  <p id="cakeMessage" class="cake-message">
+    Make a wish and cut the cake!
+  </p>
+
+</section>
+
+
+    <!-- LOVE MESSAGE -->
+    <section class="message-section">
+      <div class="message-box">
+        <div class="message-heart">💜</div>
+        <p class="small-heading">A LITTLE MESSAGE FOR YOU</p>
+        <h2>You're My Favourite Universe</h2>
+        <p>
+          Among billions of stars, my heart found its favourite light.
+          Every moment with you becomes a memory I want to keep forever.
+        </p>
+        <div class="signature">With Love, Always ❤️</div>
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final-section">
+      <div class="final-heart">💖</div>
+      <p class="small-heading">ONE LAST THING...</p>
+      <h2>You're My <span>Forever</span></h2>
+      <button class="glow-btn" id="surpriseBtn">
+        OPEN YOUR SURPRISE 🎁
+      </button>
+      <p id="surpriseMessage" class="surprise-message" ></p>
+    </section>
+
+<!-- FINAL OUR STORY PAGE -->
+<section class="our-story-page" id="ourStory">
+
+    <div class="story-decoration">✨ 💜 ✨</div>
+
+    <p class="small-heading">THE MOST BEAUTIFUL CHAPTER</p>
+
+    <h2>Our <span>Story ❤️</span></h2>
+
+    <div class="story-card">
+
+        <div class="story-heart">💖</div>
+
+        <h3>Once Upon A Time...</h3>
+
+        <p>
+            Adi oka Varsham kurustunna morning  appudu hero  oka ammyini first time chustaduu vallu 10 class exams aipoyaka short term. Polytechnic,aprjc kosam join aitharuuu appudu aa pillani mana hero chustaduu dani love at first sight chinnaga mana hero ki daily exams lo help chestadii aa ammayi chinnaga valla iddari madya oka manchi bond create aithadii ala chinnaga vallu iddaru  chala close se aitharuuu okariki okaru ante chala ishtamm vallu iddaru godava padatharuu kani vere vallu vallani ante asalu oorukoruu anthala closee ila valla iddariki love create ayye tappudu  aa pilla valla nanna vachi manam relative thanu neeku Chelli aithadi ani shock istaduu vallu nijamganee relatives ayyaru valla iddariki chala kashtamm gaa undii adi vallu tisukoleka pottunaruu kani iddariki okaru ante okariki chala ishtammm kani konni situation valla families kosamm  finally gaa idi vaddu ani oka understanding meedaki vachi silent vellipotharuuu ala aa amayi polytechnic aa abbayi intermediate join aitharuu aa abbayi ee two years gap lo chala miss aithaduu aa ammayini thana kosam chala social media platforms lo search chestaduu valla iddari daggara evari numbers kuda levuu ala aa abbayidi two years aipothundiii chinnaga btech kosam short term join ayyi ala short term complete chesukonii intiki vastaduu inthaloo oka surprisee aa ammayii valla relatives valla intiki vachindii  ammayi valla relatives valadi abbayi valadi same village soo alaga 2 years tarwata oka sari Kalisi valla instagram id share chesukonii conversation start chestaruuu  ala malla chinnaga Convo oka 2 days nadustadiii inthaloo aa ammayi valla bestie ni  introduce chestadi aa abbayiki  aa abbayiki full jealousy inka possesiveness ekkuvaa kani adi thanakiii cheppaleduu ala konni rojulu nachalundanee vadu valla bestie tho thana kosamm matladathaduu inka konni rojulakii aa abbayiki eapcet results vastayii web councelling start chesaru inthaloo aa ammayi kurnool ani aa abbayi kuda kurnool pedathadu adi kurnool vastadii inthaloo aa ammayi ee abbayi vachina 2 months vellipothadii vere college ki vizag adi  inka tarwata veedu kuda poleeeni paristitiiii inka ala long distance relationship nadustundii adi love ani telusu adi iddariki undani kuda telusuuu but adi accept cheyali ante mana country citizens emantaruu intlo vallu emataruu parents idi oppukoru ani chala bayamm intjalonee aa abbayiki inka ekkuva feelings vastayii aa ammayi meeda ala aa abbayi entha cheppina aa ammayi convinced avvadu soo chinnaga thanaini marchipodaniki try chestaduu kani adi avvadu  ee distance loo vadiki 2 times lo love lo fail aithaduu vallani true ganee chesaduu but fail ayyaduu kani aa ammayi meeda ekkada premaaa taggaleduuu inthala love chestuu thananii oka Chelli  laga accept CHESI entha unna sare adi physically matramee not mentally thanani entha dooram pedadam anukunna sare aa abbbayi valla kaduu inthaloo ee ammayiki valla bestie tho emaina godava vachina  thanu lonely aithadii inka valla room mateS kani  valla frnds tho kani emaina godava vastee lonely gaa feel aithadiii kani ikkada matram god's gift aa ammayi eppudu lonely gaa feel ayinaa aa abbayi pakka call chestaduuu thanaki aa ratio  100ki 99% maximum 
+        </p>
+
+        <p>
+            Ala koncham koncham edo okati nadustundii but definitely adi love ani cheppalenu ala love kadu ani kuda cheppalemuuu soo ila nadustundii thanu vizag vellina tarwata konni situation aa abbayini chala bada pettindi aa ammayi valla bestie tho trip ki vellinappudu,aa abbayi tho call matladuthu valla bestie call cheste aa abbayi call cut cheydamm ila valla bestie chethaa annam tinipinchikovadamm ilaa enno aa abbayi ki chala bada vachindii kani abbayii aa ammayini eppudu vadili pettaleduu aa abbayi kuda tappu chesaduu kani ee amayi undi ante aa ammayi tho nee matladevaduu ila abbayi enni sarlu bada padi thanato oka 10-20  days matladakunda undii malla thanki call chestee aa time ki thanu badalo untadii veedu nenu Enduku vellana ani ammayi adagaduu veediki cheppe chancee raleduu kani okasarii aa ammayi adigindii aa abbayi mothammm cheptaduu kani still no change same situation same timings exactly samee  adi aa ammayi kuda telusu ee valla aa abbayi feel aithunadu ani still no changes alaaa abbayi life ala pothundi
+        </p>
+
+        <p>
+            Inthaloo aa ammayiki kaludam ani anukundii but kani adi eppudu kaledu chala sarlu plan chesinaa okasari matramee aindii thanuu aa abbayi kosam first vasta ani cheppindi kurnool ki konni days tarwata valla bestie di kuda birthdayy ani inka vastaleyu ani cheppindi kani aa abbayiki chala bada vastundii em cheyalooo ardham katleduu sare lee ani vachaka aa abbayitho kakundaa valla bestie tho nee matladuthundii aa abbYiki final gaa im the 3 rd person ani anipistadii kani valla bestie lenappudu chala manchigaa matladathadii aa moment chalu vadikii aa chinna moment aa ammayitho best memories create chesukuntaduu inthalooo Vadiki chala bada pain vastadii  kani aa ammayiki cheppaduu inni rojulu aa abbayi meeda aa ammayiki ki love ledu anukuntaduu inthalooo valla iddari journey start aithadii aa abbayi aaa ammayi kosam chesina customized photo album istaduu inka aa ammayini miss ayina moments nii thana kosam chesina collection inka enno aa ammayiki chupistaduu aa ammayiki final gaa aaa ammayi edustadiii aa abbayini hug chesukuntadiii inka aa abbayiki idi oka best moment aipoindii intha badallo unna sare thana valla thanu ichinaa hug tho full happy inka thana kosam edchindiii anna feel inka chaala happy kani adi love kadu aa ammayi thana life lo radu ani gurthochinaa pratisari vadu chala feel aithaduu inka valla iddariki destiny ledu ani anukuntaruu kani iddariki okari meeda okariki chala care,love , affection inka enno mixed emotions iddariki iddari meeda
+        </p>
+
+        <p>
+            No matter how many pages life turns,
+            I want you beside me in every chapter.
+        </p>
+
+        <div class="story-infinity">∞</div>
+
+        <h3>It's Just The Beginning...</h3>
+
+            Two Hearts. One Story. Inf
+      
+      inite Love. ❤️
+        <p class="story-ending">
+        </p>
+
+    </div>
+
+    <button class="close-story-btn" id="closeStoryBtn">
+        Close Our Love Story 📖
+    </button>
+
+</section>
+    <section class="final-letter-page" id="finalLetter">
+
+    <div class="letter-stars"></div>
+
+    <div class="final-letter-content">
+
+        <div class="final-heart">💜</div>
+
+        <p class="letter-small-title">
+            ONE LAST THING...
+        </p>
+
+        <h1>My feelings From My Heart</h1>
+
+        <p class="letter-subtitle">
+            Every word here carries a piece of my heart.
+        </p>
+
+        <div class="letter-paper">
+            <div class="letter-top">To My Favourite Person ❤️</div>
+
+            <div class="letter-text" id="finalLetterText">
+               Pottii potti pottiii
+I wishing you a very Happy Birthday pottamma em cheppali  lo ardham aithaledeeee
+Naa life lo oka important chapter nuvvu adi Elanti chapter ante Kalisi undakapothey bathakalem ani thelsina kuda kalavaleni bandham
+Heee edi nuvvu cheppindeeee pottammaa  kani still hopinggg pottammaa kalustamm ani missing you a lott pottammaa seriously konni sarlu chala ante chala feell ayyaaa raa asalu nuvvu untavaa ani ante enthainaaa first love @special love kada antha easy gaa ayyeddii kadu kani elago ala gadipesaa dayss  ala nuvvu sudden vachavv appudu inka happiness  entha ante adi Cheppa lenanthaa pottammaa ala vachakaa neetho happy feel ayina danikanteee bada ekkuvaa feel pottammaa 😔 adi nuvvu kavalani cheyavuu but manaki expectations ani konniti valla chala badapadatamm dani tarwata telusukunna pottammaa zero expectations unte happy kada ani appudu start chesaaa malla ninnu love cheyadammm  appati nunchii ippati varakuu entha feeel avvu adi akkadee aa next min adi undaduuu undanivvanuu malli nuvvu naa valla ekkada feel aithavooo ani chinna bayammmm aina Ippudu maa pottammma enthalaa maripoindii antee Naku love cheptundiiiii,Umma peduthundiii asalu ee 2026 entha bada padda anthala edchanuuu pottammaa entha alone gaa feel ayya antee nakantu evaru leru ani Cheppu chala ante chala feel ayya finally Naaa pottamma naa kosammm vachindiii I don't know Naku ippatiki ardham kavatleduu nv return cheptunav ante Naku sudden gaa shock loki potunnaaa seriously ippatiki inka emainaaa chedammaaa ani anukuntunnaa inka extra gaa thana birthdayyy edi life long thanaki gurthundaliii ani Cheppu chala anukuntunna pottammaa seriously Ippudu kuda chesinaa template kii oka kothaa page cheyalani ani idea vachindiii seriously chala happy gaa undi pottamma neetho unna prati moment life long marchiponuuuuu adi life long naathone undaliii  untundiiii alaneeee nuvvu kuda naatho life long untavvv ani anukuntunnaa potttiiiiii plzz undippoo nv ichina prati moment entha happy ante antha raa avi chalu bathakadanikii kani ippudu antee aa moments Naku inka kavalani undiii pottiii neetho lekkunaa sare veldamaaa ani thoughts enni vastunayi antee anni vastunayiii asalu marchipolekunnaaax ave thoughts pada velli kaluddammm enthala ante antha laaa...........
+Your are my favourite chapter in my life raa aa favourite chapter end lekundaa chuduuu pottiii aa chapter ki to be continued undali kani the end undakudauuu pottammmaaa once again I wishing a very happy birthday pottammmaa,naviii navya,welyyy,wesnaa I love u pottammma stay strong always be happy yy take care pottamma njoy the dayyy hope you are the best to meee and mine best to youuu thank you so much potti for giving a best life best memories beautiful ideas,and emotions sadness kani happy kanii anni emotions Kalisi neethone undalii ala life long undipovaliii pottammaa thanku thank  u soo much raa pottammaaaa love you pottammaaa,navyaa from praveen to pottammmaaa and milky to navyaaaaa🫂🥰🌹 miss u my pottammmaaàaaaa 
+              Pottii...... ela cheppali em chepali ardham katleduu. kani  nuvvu natho unna time chala ante chala nachindii raa 17,18,19 super vere level pottiii idi nijamaaaa nake ippatiki ardham katleduuuu 17 nuvvu vachav  asalu nenu expect cheyaleduuu nenu velli hug chesukunta aniiii pottiiii it's tooo much love raa seriously eyes lo nunchi drops vachayiii i can't imagine that feeling asalu adi nenu asalu anukoledu chala ante chala happy ga undii 🥰🥺💜🫂🫂 inka 18 Naku emi nachaleduuu but nenu 40% ista nuvvu natho unna one min aina adi 100% so kani konni reasons valla 40 %🫂 so inka last day abba wow wow wow asalu expect cheyaledu .devudiki thanks cheppali  raa seriously nenu neetho antha sepu unna seriously adi ippatiki najamaaa anjipistundiii ardham katleduuu 1hour 30 min nee cheek and nee face ni chustu unna seriously neeku oka gift kuda icha like nenu naa hand tho tisukonii nee forehead ki ichaaa inka nee forehead ni naa forehead tho touch chestunna potti seriously I can't asalu  aa feel asalu i can't imagine chala ante chala bagundiiii inka neeku album ichinappudu  seriously antha nenu expect cheyaleduuu seriously🌹❤️ nuvvu chala happy ayyav inka anduloo I'm the first neeku customize gifts ichina vallalo seriously chala ante chala happy🫂 night neetho unna prati nimishamm waste kakudadu ani ninnu chustunee unnaa seriously chala happy pottamma love u pottamma finally the way you hug 🫂 me broooo seriously I'm flat raa gnt to pnr bus lo danike blushhh asalu appudu naa heart ❤️ abba full speed chala nachesavv  raa pottii inka neetho kurchunna moment ante manchiga ninnu gattiga hug chesukoni manchiga kurchunna seat looo chala  ante chala ekkuva ee life ki asalu oka person nee life lone undadu  ani anukuntee thanu neetho one day raa unte asalu em cheyalii seriously nee kosamee entha nidra vachinaa sare pakkana petti ninnu chustu unna raa  seriously ippatiki naa valla aithaleduu mrng nuvvu vellinappati nunchi okatee thinking nee gurinchi .asalu emi ardham kavatleduu  nakuu full. Thinking nee gurinchiii em chestunava ani ante Naku ikkada motham night replay aithundii asalu prati okka moment asalu velakattalenanthaaaa kani ippatiki nuvvu nannu hug chesukunna moment asalu marchipoleka potunna raa potti inka neeku hand gift  potti pottiiii asalu kavatledu raa seriously natho undi po raa plzz ilaneee plzz pottamma natho undi poo plzz potamma love u pottamma nuvvu. Inka nee kosam 2 surprises nee kosam unnayi raaa still in progress but neeku nenu rd ki veele lopuu neeku ichestaa i mean maa pottamma ki ichestaa seriously love u pottammaa still ninna 2 items navhinayi anukuntuna aa  album inka naa insta collection next 2 (surprisee)😁
+Finnaly pottamma nuvvu natho unte chala ante chala happy gaa undii raa plzz naatho undi pooo raa pottamma plzzz plzzz plzzzz love u potti ❤️miss u pottamma 🫂 still inka Naku neetho undali anipistundiii only nuvvu matrameee inka evaru vaddu antheyyyyyy only u and mine. seriously thank you soo much pottamma for giving a wonderful moment in my life ila neetho life long undali ani undi pottiii plzzz 🥺🥺🥺🥺
+Potti Naku em cheyalo oo ardham katledu pottamma seriously chala ante chala miss aithunaa raa nuvvu kavali ani undii potti plzzz pottamma plzz undi po raa mrng nunchi motham nee gurincheee raa thinking seriously asalu emi cheyaleduu amma chekkestadii pakka em pani cheyaleduu 😁 kaligaa unna ani nee kosam 2 surprises lo oka surprise complete chesinaaa aipoindii pottamma seriously 😳 entha baga vachindiii antee antha bagaaa seriously neeku chala navhutadiii kani nuvvu eppudu edchaku pottamma asalu plzz raa Naku ippatiki nenu nuvvu edchedii tisukole unna 🥺 seriously naa valla aithaleduu plzz raa im sry pottamma ante Naku ninnu tittali ani undi kani ela tittalooo ardham katleduu asalu aithaleduu kopam vachindiii ninna Ippudu aithey edustunna plzz pottamma natho undi po raa plzzz 🥺 plzzz plzzz kani nuvvu eppudu edchaku neeku nenu unna pottammaaa seriously ninna nalo unna kopanni motham just oka look tho these savvv motham kopam poindiii nakiii seriously chala ante chala kopam vachindiii I'm the third willing laa anipinchindi kani bus ekkaka motham maripoindiii kani nijamganee bus mundu varakuuu I'm the third person Eyy kada entha inaa ante pottamma naa life lo andariki nenu third willing including friendahip lo yhrid person direct Naku kavali anukunna vallu leru appudu nijamga entha badha vestadiii antee chala potti Ippudu amma ledu kabatti saripoindiii ledantee nduku edustunav ani fulll inka Naku saveee seriously kopam tho 2 times nenu cheyyo kosukunna pottii edi neeku cheppaleduu ante Naku kavali anukunna vallu natho undaaru ani telisi nappudu adi chala hurting chala pain entha ante entha. Naku love kadu raa nannu care chese  nannu happy chusukunee ammayi kavali Naku ajj happy ,theeta,sad,angry alll emotion cheppukuneee maa kavaliii potti Kani Naku aa Devudu aa adrustamm ivvaledu lee nenu entha expect cheyala poinaa atleast min expectations kuda avvatledhu adi Naku aithaleduu nenu 60% chestee vallu atleast oka 5%,10% adi chalu Naku potti em vaddu naku kavali anukunna vallu antha vallaki koncham gap lo nee nannu replace chesey vallu vachestaruu ade nakee jatuguthadii naa life mothamm even frnds lo kudaa evaru undaru  natho vachee aa happiness kosam vastaru malla routinee life ante Naku evaru leraaa pottiii Naku edupuvastundiii pottamma naa valla kadu Eyy seriously chala days tarwata nee daggara entha happy gaa unna ante antha adi mrng percentage vesinaa sare adi seriously cheppalenu naatho unna aaa konni moments mind ala rotate aithu unnayi chala days happy gaa unna potti thank you so much raa seriously matham nee valee paiki entha navvinaa Lopala chala ante chala bada undi raa seriously thank you so much raa pottamma for memorable moments in my life thank you soo much and sorry pottamma love u miss u byee take career nijamganee Naku evaru leru..........🥺 I'm alone  im alone im alone im alone im  alone............🥺
+Mee andariki cheptunna kada Naku bada vaste cheppalenu cheppalenu andaru Naku kuda cheppalevaa antunaru kani evaraina nenu unna raa feel kaku em kaduu ani chepandraa chaluu Naku oka manchi mata chalu nenu neethonee unaaa aa okkaa  mata chaluuu natonee  only minee valla kosam emaina chestaa raa nijamm raa naki bada vaste nenu cheppalenu  nijamm nenu cheppalenu...... Em aithundoiio asalu ardham katledu pottamma sry pottamma take caree bye miss u pottamma and thank you so much raaa
+            </div>
+
+            <div class="letter-sign">
+                Forever Yours,
+                <span>❤️</span>
+            </div>
+        </div>
+
+        <div class="final-infinity">∞</div>
+
+        <h2>Our Story Never Ends...</h2>
+
+        <p class="final-ending">
+            Two Hearts. One Promise. Infinite Love. 💜
+        </p>
+
+    </div>
+    </section>
+
+<!-- BOOK CLOSING SCREEN -->
+<div class="book-close-screen" id="bookCloseScreen">
+
+    <div class="closing-book">
+        <div class="closing-cover">
+            <span>💜</span>
+            <h2>Our Love Story</h2>
+            <p>Forever & Always</p>
+            <div>∞</div>
+        </div>
+    </div>
+
+    <p class="closing-text">Our story will live forever... ❤️</p>
+
+</div>
+
+    <footer>Made with infinite love 💜
+    POTTAAMMAA</footer>
+  </main>
+
+<!-- 3D PAGE TURN TRANSITION -->
+<div class="page-turn-layer" id="pageTurnLayer">
+    <div class="turning-page">
+        <div class="page-front">💜</div>
+        <div class="page-back">∞</div>
+    </div>
+</div>
+
+<!-- POTTI LOVE POPUP -->
+<div id="pottiPopup" class="potti-popup">
+    Potti ❤️
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
